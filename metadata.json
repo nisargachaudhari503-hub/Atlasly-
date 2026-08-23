@@ -1,0 +1,6 @@
+{
+  "name": "Atlasly",
+  "description": "A premium, minimalist full-stack travel planner and itinerary crafter featuring AI-generated trip guides, interactive maps, drag-and-drop planning, weather forecasting, and offline PDF printable outputs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
